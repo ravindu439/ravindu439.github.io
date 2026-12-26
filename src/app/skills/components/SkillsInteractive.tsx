@@ -196,7 +196,7 @@ export default function SkillsInteractive() {
 
   const metrics: Metric[] = [
   {
-    label: "Current GPA",
+    label: "Degree GPA",
     value: "3.64/4.0",
     icon: "AcademicCapIcon",
     color: "bg-primary"
@@ -214,8 +214,8 @@ export default function SkillsInteractive() {
     color: "bg-accent"
   },
   {
-    label: "Study Year",
-    value: "4th Year",
+    label: "Graduated",
+    value: "Oct 2026",
     icon: "ClockIcon",
     color: "bg-secondary"
   }];

@@ -10,7 +10,7 @@ import ResponseInfo from './components/ResponseInfo';
 
 export const metadata: Metadata = {
   title: 'Contact - TechFolio Pro',
-  description: 'Get in touch for job opportunities, freelance projects, collaborations, or mentorship. Multiple ways to connect including email, phone, and social media. Response within 24-48 hours.',
+  description: 'Get in touch for job opportunities, collaborations, or mentorship. Multiple ways to connect including email, phone, and social media. Response within 24-48 hours.',
 };
 
 export default function ContactPage() {

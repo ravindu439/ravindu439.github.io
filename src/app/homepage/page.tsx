@@ -4,7 +4,7 @@ import HomepageInteractive from './components/HomepageInteractive';
 
 export const metadata: Metadata = {
   title: 'Homepage - Ravindu Lakshan',
-  description: 'Welcome to Ravindu Lakshan\'s portfolio showcasing computer engineering undergraduate projects, innovative projects, and technical skills. Explore featured work, technology stack.',
+  description: 'Welcome to Ravindu Lakshan\'s portfolio, a software engineer and computer engineering graduate, showcasing projects and technical skills. Explore featured work, technology stack.',
 };
 
 export default function HomePage() {

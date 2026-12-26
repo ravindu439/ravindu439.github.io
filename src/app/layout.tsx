@@ -9,7 +9,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: 'Ravindu Lakshan portfolio',
-  description: 'Portfolio of Ravindu Lakshan, a computer engineering undergraduate showcasing projects, skills, and experience in computer architecture, embedded systems, and software development.',
+  description: 'Portfolio of Ravindu Lakshan, a software engineer and computer engineering graduate showcasing projects, skills, and experience in computer architecture, embedded systems, and software development.',
   icons: {
     icon: [
       { url: '/favicon.ico', type: 'image/x-icon' }

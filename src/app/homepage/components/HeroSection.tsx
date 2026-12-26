@@ -61,7 +61,7 @@ const HeroSection = ({ className = '' }: HeroSectionProps) => {
           <div className="space-y-8">
             <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full">
               <Icon name="SparklesIcon" size={20} variant="solid" className="text-accent" />
-              <span className="text-sm font-body font-medium">Available for Opportunities</span>
+              <span className="text-sm font-body font-medium">Software Engineer at Sysco LABS</span>
             </div>
 
             <div className="space-y-4">
@@ -69,7 +69,7 @@ const HeroSection = ({ className = '' }: HeroSectionProps) => {
                 Hi, I'm <span className="text-accent">Ravindu Lakshan</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl font-headline font-semibold text-white/90">
-                Final-Year Computer Engineering Undergraduate
+                Software Engineer | Computer Engineering Graduate
               </h2>
             </div>
 
@@ -87,7 +87,7 @@ const HeroSection = ({ className = '' }: HeroSectionProps) => {
             </div>
 
             <p className="text-lg font-body text-white/70 max-w-xl">
-              Currently interning at WSO2, building backend services in Go for a Go-based open-source IAM platform. Passionate about Computer Architecture, Embedded Systems, and Neuromorphic Computing, with hands-on experience in Machine Learning, Computer Vision, and Full-Stack Development.
+              Software Engineer at Sysco LABS since November 2026, after graduating in Computer Engineering from the University of Peradeniya and completing a Software Engineering internship at WSO2, where I built SCIM 2.0 support in Go for the Thunder open-source IAM platform. Passionate about Computer Architecture, Embedded Systems, and Neuromorphic Computing, with hands-on experience in Machine Learning, Computer Vision, and Full-Stack Development.
             </p>
 
             {/* CTA Buttons */}

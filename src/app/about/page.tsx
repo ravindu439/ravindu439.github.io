@@ -55,10 +55,10 @@ export default function AboutPage() {
     name: "Ravindu Lakshan",
     tagline: "Computer Architecture & Embedded Systems Enthusiast",
     image: "/assets/images/profile.png",
-    imageAlt: "Ravindu Lakshan - Computer Engineering Undergraduate at University of Peradeniya"
+    imageAlt: "Ravindu Lakshan - Software Engineer at Sysco LABS and Computer Engineering Graduate of the University of Peradeniya"
   };
 
-  const originStory = "I am a motivated 4th-year Computer Engineering undergraduate with a broad and applied technical skill set. My core academic interests are rooted in Computer Architecture, Embedded Systems, and futuristic fields like Neuromorphic Computing. I possess hands-on proficiency in advanced software domains, including Machine Learning, Computer Vision, and Web/Software Development. I am passionate about leveraging this diverse knowledge base to engineer innovative solutions, and I bring strong collaborative teamwork capabilities to challenging projects.";
+  const originStory = "I am a Software Engineer at Sysco LABS and a Computer Engineering graduate of the University of Peradeniya (2026) with a broad and applied technical skill set. My core academic interests are rooted in Computer Architecture, Embedded Systems, and futuristic fields like Neuromorphic Computing. I possess hands-on proficiency in advanced software domains, including Machine Learning, Computer Vision, and Web/Software Development. I am passionate about leveraging this diverse knowledge base to engineer innovative solutions, and I bring strong collaborative teamwork capabilities to challenging projects.";
 
   const milestones: StoryMilestone[] = [
   {
@@ -86,10 +86,22 @@ export default function AboutPage() {
     icon: "RocketLaunchIcon"
   },
   {
-    year: "2026",
+    year: "Apr-Oct 2026",
     title: "Software Engineering Internship",
-    description: "Joined WSO2 as a Software Engineering Intern, contributing SCIM 2.0 support to the Thunder Go-based open-source IAM platform.",
+    description: "Interned at WSO2 (Apr - 9 Oct 2026), contributing SCIM 2.0 support to the Thunder Go-based open-source IAM platform.",
     icon: "BriefcaseIcon"
+  },
+  {
+    year: "Oct 2026",
+    title: "Graduation",
+    description: "Completed my B.Sc. Engineering (Hons.) in Computer Engineering at the University of Peradeniya.",
+    icon: "AcademicCapIcon"
+  },
+  {
+    year: "Nov 2026",
+    title: "Software Engineer at Sysco LABS",
+    description: "Started my first full-time role as a Software Engineer at Sysco LABS on 16 November 2026.",
+    icon: "RocketLaunchIcon"
   }];
 
 
@@ -119,27 +131,37 @@ export default function AboutPage() {
   const timelineEvents: TimelineEvent[] = [
   {
     id: 1,
-    year: "2022-Present",
+    year: "2022-2026",
     title: "B.Sc. Engineering (Hons.) Computer Engineering",
     organization: "University of Peradeniya",
-    description: "Current GPA: 3.64/4.0. Focused on Computer Architecture, Embedded Systems, Machine Learning, and Software Development. Active in technical societies and research projects.",
+    description: "Graduated in October 2026 with a GPA of 3.64/4.0. Focused on Computer Architecture, Embedded Systems, Machine Learning, and Software Development. Active in technical societies and research projects.",
     skills: ["Computer Architecture", "Verilog HDL", "Python", "C/C++", "React.js", "Machine Learning"],
     icon: "AcademicCapIcon",
     type: "education"
   },
   {
+    id: 9,
+    year: "Nov 2026-Present",
+    title: "Software Engineer",
+    organization: "Sysco LABS",
+    description: "Working as a Software Engineer at Sysco LABS, a full-time role I started on 16 November 2026, right after completing my internship at WSO2 and graduating in Computer Engineering.",
+    skills: [],
+    icon: "BriefcaseIcon",
+    type: "work"
+  },
+  {
     id: 7,
-    year: "Apr 2026-Present",
+    year: "Apr 2026-Oct 2026",
     title: "Software Engineering Intern",
     organization: "WSO2 - Thunder IAM Platform",
-    description: "Implementing SCIM 2.0 (RFC 7643/7644) support for Thunder, WSO2's Go-based open-source IAM platform, including Users, Groups, Schemas, ServiceProviderConfig and ResourceTypes endpoints. Built RFC-compliant REST endpoints with request validation, error handling, and multi-valued/complex attribute support, integrated into the auth middleware with CORS and permission-scoped authorization. Wrote unit tests using Go Mockery for service interfaces, achieving high coverage across handler, service, and resource layers.",
+    description: "Implemented SCIM 2.0 (RFC 7643/7644) support for Thunder, WSO2's Go-based open-source IAM platform, including Users, Groups, Schemas, ServiceProviderConfig and ResourceTypes endpoints. Built RFC-compliant REST endpoints with request validation, error handling, and multi-valued/complex attribute support, integrated into the auth middleware with CORS and permission-scoped authorization. Wrote unit tests using Go Mockery for service interfaces, achieving high coverage across handler, service, and resource layers.",
     skills: ["Go", "REST APIs", "SCIM 2.0", "Go Mockery", "Git"],
     icon: "CpuChipIcon",
     type: "work"
   },
   {
     id: 8,
-    year: "2024-Present",
+    year: "2024-2026",
     title: "Freelance Software Developer",
     organization: "Self-Employed",
     description: "Delivered custom software solutions end-to-end (requirements to deployment) for diverse clients, building responsive web apps and automation scripts using modern tools while meeting deadlines and quality expectations.",

@@ -42,7 +42,6 @@ const ContactFormSection = ({ className = '' }: ContactFormSectionProps) => {
   const inquiryTypes = [
     { value: 'general', label: 'General Inquiry' },
     { value: 'job', label: 'Job Opportunity' },
-    { value: 'freelance', label: 'Freelance Project' },
     { value: 'collaboration', label: 'Collaboration' },
     { value: 'mentorship', label: 'Mentorship' },
     { value: 'speaking', label: 'Speaking Engagement' }

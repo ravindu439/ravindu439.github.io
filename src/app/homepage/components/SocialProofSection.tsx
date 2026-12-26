@@ -17,7 +17,7 @@ const SocialProofSection = ({ className = '' }: SocialProofSectionProps) => {
     {
       icon: 'AcademicCapIcon',
       value: '3.64',
-      label: 'Current GPA',
+      label: 'Degree GPA',
       color: 'text-primary',
     },
     {
@@ -34,8 +34,8 @@ const SocialProofSection = ({ className = '' }: SocialProofSectionProps) => {
     },
     {
       icon: 'UserGroupIcon',
-      value: '4th',
-      label: 'Year Undergraduate',
+      value: '2026',
+      label: 'B.Sc. Engineering Graduate',
       color: 'text-brand-blue',
     },
   ];

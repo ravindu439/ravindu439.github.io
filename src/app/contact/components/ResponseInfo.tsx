@@ -17,13 +17,13 @@ const ResponseInfo = ({ className = '' }: ResponseInfoProps) => {
       id: '2',
       icon: 'CalendarIcon',
       title: 'Availability',
-      description: 'Open to full-time, contract, and freelance opportunities'
+      description: 'Open to collaborations, mentorship, and conversations about interesting projects'
     },
     {
       id: '3',
       icon: 'GlobeAltIcon',
       title: 'Time Zone',
-      description: 'Pacific Time (PST/PDT) - Available for global collaboration'
+      description: 'Sri Lanka Standard Time (UTC+5:30) - Available for global collaboration'
     },
     {
       id: '4',
