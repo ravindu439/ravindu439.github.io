@@ -211,6 +211,35 @@
       "website": "",
       "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d",
       "featured": true
+    },
+    {
+      "id": 9,
+      "title": "RupeeFlow - Personal Finance App",
+      "slug": "rupeeflow",
+      "category": "Mobile Development",
+      "description": "Local-first, offline personal finance app for Android that tracks income, expenses, accounts, credit cards, loans, installments and budgets, with no ads and no tracking.",
+      "longDescription": "Designed and built RupeeFlow, a personal finance app for Android that brings income, expenses, accounts, credit cards, loans and installments into one calm interface. All data is stored on the device and the app works fully offline. There is no backend server: users sign in with Google and back their data up to a hidden app folder in their own Google Drive, so it can be restored on a new phone. Currently shared as a private-preview APK with a public landing page and privacy policy.",
+      "technologies": ["Flutter", "Dart", "Google Sign-In", "Google Drive API", "Android"],
+      "features": [
+        "Accounts and credit cards with statements, due dates and minimum payments",
+        "Monthly category budgets, a bills planner, and one-time budgets for trips or events",
+        "Loan and lending tracking with every payment recorded and balances always clear",
+        "Installment plans on cards or accounts with paid and upcoming payments",
+        "Insights by category, day, account and tag, with spending trends",
+        "Reminders for bills, loan payments and card due dates, plus optional bank-SMS drafts (off by default)",
+        "Local-first and offline, with backup and restore through the user's own Google Drive",
+        "No ads, no analytics, no data sold or shared"
+      ],
+      "myRole": "Solo Developer",
+      "myContribution": "Designed, built, signed and released the app end-to-end, including the Google Drive backup flow, versioned APK releases on GitHub, and the landing page and privacy policy.",
+      "timeline": "Nov 2026 - Present",
+      "organization": "Personal Project",
+      "type": "Independent Project",
+      "status": "In Development",
+      "github": "",
+      "website": "https://ravindu439.github.io/rupeeflow-app/",
+      "image": "/assets/project-thumbnail/rupeeflow.png",
+      "featured": true
     }
   ]
 }

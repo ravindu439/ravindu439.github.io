@@ -1,9 +1,27 @@
 {
   "timeline": [
     {
-      "year": "2026",
+      "year": "Nov 2026-Present",
+      "title": "RupeeFlow - Personal Finance App",
+      "description": "Building RupeeFlow, a local-first, offline Android personal finance app (Flutter) covering accounts, credit cards, loans, installments and budgets, with backup to the user's own Google Drive and no ads or tracking.",
+      "type": "achievement"
+    },
+    {
+      "year": "Nov 2026-Present",
+      "title": "Software Engineer - Sysco LABS",
+      "description": "Joined Sysco LABS as a Software Engineer on 16 November 2026, moving straight from my WSO2 internship into a full-time engineering role.",
+      "type": "achievement"
+    },
+    {
+      "year": "Oct 2026",
+      "title": "B.Sc. Engineering (Hons.) Computer Engineering - Graduated",
+      "description": "Completed my degree in Computer Engineering at the University of Peradeniya, with a focus on Computer Architecture, Embedded Systems, and Machine Learning.",
+      "type": "education"
+    },
+    {
+      "year": "Apr 2026-Oct 2026",
       "title": "Software Engineering Intern - WSO2 (Thunder IAM Platform)",
-      "description": "Implementing SCIM 2.0 (RFC 7643/7644) support for Thunder, WSO2's Go-based open-source IAM platform, including Users, Groups, Schemas, ServiceProviderConfig and ResourceTypes endpoints, with unit tests using Go Mockery.",
+      "description": "Implemented SCIM 2.0 (RFC 7643/7644) support for Thunder, WSO2's Go-based open-source IAM platform, including Users, Groups, Schemas, ServiceProviderConfig and ResourceTypes endpoints, with unit tests using Go Mockery. Completed the internship on 9 October 2026.",
       "type": "achievement"
     },
     {
@@ -19,9 +37,9 @@
       "type": "achievement"
     },
     {
-      "year": "2024-Present",
+      "year": "2024-2026",
       "title": "Freelance Software Developer",
-      "description": "Delivering custom software solutions end-to-end, from requirements to deployment, for diverse clients as a self-employed developer.",
+      "description": "Delivered custom software solutions end-to-end, from requirements to deployment, for diverse clients as a self-employed developer.",
       "type": "achievement"
     },
     {
